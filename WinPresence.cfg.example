@@ -1,0 +1,9 @@
+{
+   "idleSeconds" : 600,
+   "lockTrigger" : true,
+   "micTrigger" : true,
+   "micIgnore" : [],
+   "pollSeconds" : 3,
+   "sipCode" : 486,
+   "reason" : "Busy Here"
+}
